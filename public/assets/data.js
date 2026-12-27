@@ -22,7 +22,7 @@ const PROFILE = {
     'Before the services, there were the problems: 1500+ of them, an Expert badge on Codeforces, and a habit of reaching for the algorithm before the framework.'
   ],
   facts: [
-    { k: 'now',      v: 'Backend Intern @ Joveo' },
+    { k: 'now',      v: 'Backend Developer @ Joveo' },
     { k: 'stack',    v: 'Java · Spring Boot · Kafka · PostgreSQL · AWS' },
     { k: 'degree',   v: 'BTech + MTech, IIT (BHU) Varanasi' },
     { k: 'rating',   v: 'Codeforces Expert (1708) · LeetCode Knight (1977)' },
@@ -33,7 +33,7 @@ const PROFILE = {
 const EXPERIENCE = [
   {
     company: 'Joveo',
-    role: 'Backend Intern',
+    role: 'Backend Developer',
     period: 'Dec 2025 — Present',
     current: true,
     tag: 'Java · Spring Boot · Kafka · AWS',
@@ -98,13 +98,14 @@ const PROJECTS = [
   },
   {
     name: 'ChessGo',
-    kind: 'Real-time PvP chess',
+    kind: 'Multiplayer chess & analysis',
     accent: '#2dd4bf',
-    stack: ['Express.js', 'Node.js', 'Chess.js', 'Socket.io'],
+    stack: ['Express.js', 'Node.js', 'Chess.js', 'Socket.io', 'WebRTC', 'Stockfish'],
     points: [
-      'Drag-and-drop chess with live spectating and full move validation.',
-      'Socket.io keeps board state and player roles in sync across every connected client.',
-      'Chess.js owns the rules; Node + Express manage connections and broadcast state updates.'
+      'Live two-player chess with legal-move hints, drag-and-drop moves, spectating and synchronized clocks that pause on disconnect.',
+      'Opt-in WebRTC video calls let opponents play face to face, with independent camera and microphone controls.',
+      'Idea Lab supports PGN replay, FEN positions and variations, with local Stockfish analysis, evaluation charts and candidate lines.',
+      'Optional position-aware AI coaching explains moves and plans; guided exercises explore pins, overloaded defenders and back-rank safety.'
     ],
     preview: {
       src: 'assets/chess-room-preview.png',
