@@ -115,6 +115,11 @@ const VIEWS = {
             <h3>${esc(p.name)}</h3>
             <span class="proj-kind">${esc(p.kind)}</span>
           </div>
+          ${p.preview ? `
+            <a class="proj-preview" href="${esc(p.preview.href)}" target="_blank" rel="noreferrer" aria-label="${esc(p.name)} live demo (opens in a new tab)">
+              <img src="${esc(p.preview.src)}" alt="${esc(p.preview.alt)}" width="1280" height="720" loading="lazy" decoding="async" />
+              <span>Preview · Open live demo ↗</span>
+            </a>` : ''}
           <ul class="proj-points">${p.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
           <div class="proj-stack">${p.stack.map(chip).join('')}</div>
           <div class="proj-foot">
