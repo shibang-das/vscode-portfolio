@@ -491,6 +491,11 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .92em; color: var(--
 .proj-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .proj-top h3 { margin: 0; font: 600 17px 'Inter', sans-serif; color: var(--bright); }
 .proj-kind { font: 400 11px 'JetBrains Mono', monospace; color: var(--dim); }
+.proj-preview { display: block; margin-bottom: 14px; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; color: var(--dim); text-decoration: none; }
+.proj-preview img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.proj-preview span { display: block; padding: 8px 10px; font-size: 11px; background: var(--bg3); }
+.proj-preview:hover { border-color: var(--acc); color: var(--bright); }
+.proj-preview:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
 .proj-points { margin: 0 0 14px; padding-left: 0; list-style: none; }
 .proj-points li { position: relative; padding-left: 16px; margin-bottom: 8px; font-size: 13.2px; line-height: 1.7; }
 .proj-points li::before { content: '·'; position: absolute; left: 4px; color: var(--acc); font-weight: 700; }

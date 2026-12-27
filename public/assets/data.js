@@ -106,7 +106,12 @@ const PROJECTS = [
       'Socket.io keeps board state and player roles in sync across every connected client.',
       'Chess.js owns the rules; Node + Express manage connections and broadcast state updates.'
     ],
-    links: []
+    preview: {
+      src: 'assets/chess-room-preview.png',
+      alt: 'The Chess Room with a chessboard, player clocks, game controls and video call panels.',
+      href: 'https://chess-room-j8da.onrender.com/'
+    },
+    links: [{ label: 'Play live', href: 'https://chess-room-j8da.onrender.com/' }]
   }
 ];
 
