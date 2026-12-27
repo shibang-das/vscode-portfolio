@@ -48,7 +48,7 @@ const Assistant = (() => {
           'vacancy', 'notice period', 'relocat', 'full time', 'full-time', 'join us', 'offer',
           'can i hire', 'are you available', 'availab'],
       w: 1.4,
-      a: () => `<p>Yes — open to backend and full-stack roles. Currently a Backend Intern at <b>Joveo</b> (Java, Spring Boot, Kafka, AWS), graduating from <b>IIT (BHU) Varanasi</b>.</p>
+      a: () => `<p>Yes — open to backend and full-stack roles. Currently a Backend Developer at <b>Joveo</b> (Java, Spring Boot, Kafka, AWS), graduating from <b>IIT (BHU) Varanasi</b>.</p>
         <p>Best route is email: <span class="kv">${PROFILE.email}</span> — or <a href="${PROFILE.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>, or <span class="kv">${PROFILE.phone}</span>. The résumé is at the bottom of the sidebar.</p>`,
       open: 'contact'
     },
